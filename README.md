@@ -9,8 +9,7 @@
 
 ## Introduction
 
-Independent Web3 Security Researcher with a Bachelors in Software Engineering who likes to explore complex protocols and uncover hidden bugs in them.
-
+Independent Web3 Security Researcher with a Bachelor’s in Software Engineering, specializing in DeFi, EVM, and Cairo/Starknet smart-contract security. 4+ private audits and multiple Top-10 finishes in competitive audits, with a focus on identifying high-impact vulnerabilities in complex protocols.
 
 ## Private Audits
 
