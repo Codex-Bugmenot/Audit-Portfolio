@@ -24,17 +24,24 @@ Independent Web3 Security Researcher with a Bachelor’s in Software Engineering
 
 | Date     | Project                                                                                  | Platform  | Findings | Ranking |
 | -------- | ---------------------------------------------------------------------------------------- | --------- | -------- | ------- |
-| Sep-2025 | [Super DCA](https://audits.sherlock.xyz/contests/1171)                                   | Sherlock  | 1H,1M    | -       |
-| Jun-2025 | [ChainLinkRewards](https://code4rena.com/audits/2025-06-chainlink-rewards)               | Code4rena | 1M       | 8th     |
-| May-2025 | [Primev](https://cantina.xyz/competitions/e92be0b9-b4f2-4bf2-9544-ae285fcfc02d)          | Cantina   | 1H       | 6th     |
-| May-2025 | [Stability](https://cantina.xyz/competitions/e1c0be8d-0c3d-485a-a446-a582beb120b1)       | Cantina   | 2M       | -       |
-| May-2025 | [Mystic-monorepo](https://cantina.xyz/competitions/c160af78-28f8-47f7-9926-889b3864c6d8) | Cantina   | 2H,2M    | -       |
-| Apr-2025 | [Burve](https://audits.sherlock.xyz/contests/858)                                        | Sherlock  | 1H       | -       |
-| Apr-2025 | [Forte](https://code4rena.com/audits/2025-03-forte-float128-solidity-library)            | Code4rena | 2H       | -       |
-| Mar-2025 | [Badger](https://cantina.xyz/competitions/f57ffb47-0ded-4f04-bcec-ecd7d47fad58)          | Cantina   | 1H,1M    | 7th     |
-| Feb-2025 | [Gamma-Liquidity Management](https://codehawks.cyfrin.io/c/2025-02-gamma)                | CodeHawks | 1H,2M,1L | 6th     |
-| Jan-2025 | [IQAI](https://code4rena.com/audits/2025-01-iq-ai)                                       | Code4rena | 1M       | 7th     |
-| Jan-2025 | [Daao](https://cantina.xyz/competitions/bd43bdd1-bc7f-473b-96c0-d35d37f3db33)            | Cantina   | 3H , 1M  | -       |
+| Sep-2025 | [Super DCA](https://audits.sherlock.xyz/contests/1171)                                   | Sherlock  | 1H,1M    | 50th       |
+| Jun-2025 | [ChainLinkRewards](https://code4rena.com/audits/2025-06-chainlink-rewards)               | Code4rena | 1M       | 8th(🏆)     |
+| May-2025 | [Primev](https://cantina.xyz/competitions/e92be0b9-b4f2-4bf2-9544-ae285fcfc02d)          | Cantina   | 1H       | 6th(🏆)     |
+| May-2025 | [Stability](https://cantina.xyz/competitions/e1c0be8d-0c3d-485a-a446-a582beb120b1)       | Cantina   | 2M       | 22nd       |
+| May-2025 | [Mystic-monorepo](https://cantina.xyz/competitions/c160af78-28f8-47f7-9926-889b3864c6d8) | Cantina   | 2H,2M    | 19th       |
+| Apr-2025 | [Burve](https://audits.sherlock.xyz/contests/858)                                        | Sherlock  | 1H       | 22nd       |
+| Apr-2025 | [Forte](https://code4rena.com/audits/2025-03-forte-float128-solidity-library)            | Code4rena | 2H       | 29th       |
+| Mar-2025 | [Badger](https://cantina.xyz/competitions/f57ffb47-0ded-4f04-bcec-ecd7d47fad58)          | Cantina   | 1H,1M    | 7th (🏆)    |
+| Feb-2025 | [Gamma-Liquidity Management](https://codehawks.cyfrin.io/c/2025-02-gamma)                | CodeHawks | 1H,2M,1L | 6th (🏆)    |
+| Jan-2025 | [IQAI](https://code4rena.com/audits/2025-01-iq-ai)                                       | Code4rena | 1M       | 7th (🏆)    |
+| Jan-2025 | [Daao](https://cantina.xyz/competitions/bd43bdd1-bc7f-473b-96c0-d35d37f3db33)            | Cantina   | 3H , 1M  | 41st       |
+
+## CodeHawks 🦅 First Flights
+| Number     | First Flight                                                                              | Ranking    |
+| ---------- | ----------------------------------------------------------------------------------------- | ---------- |
+|  #13       | Baba Martenitsa                                                                           |  2nd (🥈) |
+|  #16       | Mafia TakeDown                                                                            |  4th (🏅) |
+|  #17       | Dussehra                                                                                  |  12th  |
 
 ## Some other Achievements
 - Cyfrin Updraft Alumni
